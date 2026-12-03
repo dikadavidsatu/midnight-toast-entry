@@ -1,0 +1,1 @@
+{"description":"Midnight Honey-Chilli Toast — one slice, four pantry ingredients, written for make.fun's The Midnight Toast Recipe Contest.","engines":{"node":">=22.18"},"license":"MIT","name":"midnight-toast-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
